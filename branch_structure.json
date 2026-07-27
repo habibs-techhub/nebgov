@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/834-execute-batch-partial-expiry-check",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/834-execute-batch-partial-expiry-check": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/834-execute-batch-partial-expiry-check",
+    "origin"
+  ]
+}
