@@ -14,6 +14,8 @@ import json
 import sys
 
 
+import utils.transport
+import utils.session
 def check_report(path: str) -> bool:
     """Print a summary for one report file; return True if it's CI-clean."""
     with open(path) as f:
